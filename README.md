@@ -26,6 +26,12 @@ less file.txt
 head file.txt
 tail file.txt
 
+### Permissions
+
+chmod 755 file.sh     # change file permissions
+chmod +x script.sh    # make script executable
+chown user file.txt   # change file owner
+
 ## Goal
 
 Practice Linux daily to improve system administration and cybersecurity skills.
